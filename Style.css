@@ -1,0 +1,22 @@
+/* Estilos mínimos */
+body {
+  font-family: Arial;
+  background: #f0f0f0;
+  margin: 20px;
+}
+
+h1 {
+  color: blue;
+}
+
+p {
+  color: #666;
+  font-size: 16px;
+}
+
+.caja {
+  background: white;
+  padding: 20px;
+  margin: 10px;
+  border: 1px solid #ccc;
+}
